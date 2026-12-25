@@ -1,0 +1,387 @@
+/**
+ * Responsive fixes for work and portfolio sections
+ * Specifically addressing mobile display issues
+ */
+
+/* === Work Section Mobile Fixes === */
+@media only screen and (max-width: 767px) {
+    /* Add margin to work section images */
+    .our-work.work-massonary .d-grid.grid-md-3 > div {
+        margin-top: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    
+    /* Ensure proper spacing around images */
+    .our-work.work-massonary .d-grid.grid-md-3 .img-left,
+    .our-work.work-massonary .d-grid.grid-md-3 .img-center,
+    .our-work.work-massonary .d-grid.grid-md-3 .img-right {
+        padding: 10px 0;
+    }
+    
+    /* Improve image display */
+    .our-work.work-massonary .d-grid.grid-md-3 .cover-bg-img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+    
+    /* Center the name "Rudra Pratap" in header on mobile */
+    .header-personal .ah-headline.title-lg {
+        justify-content: center !important;
+        text-align: center !important;
+        width: 100% !important;
+    }
+}
+
+/* For even smaller screens */
+@media only screen and (max-width: 575px) {
+    /* Reduce margins slightly for smaller screens */
+    .our-work.work-massonary .d-grid.grid-md-3 > div {
+        margin-top: 10px !important;
+        margin-bottom: 10px !important;
+    }
+}
+
+/* === Portfolio Section Mobile Fixes === */
+@media only screen and (max-width: 767px) {
+    /* Reset grid properties to make items visible */
+    .work-massonary-grid .dsn-posts.dsn-isotope {
+        display: block !important;
+    }
+    
+    /* Portfolio item adjustments with minimal overrides */
+    .work-massonary-grid .dsn-item-post {
+        width: 100% !important;
+        margin: 20px 0 !important;
+    }
+    
+    /* Make images visible with proper display */
+    .work-massonary-grid .dsn-item-post .box-image-bg {
+        height: auto !important;
+        position: relative !important;
+        overflow: hidden !important;
+        aspect-ratio: 1/1;
+        padding-bottom: 0 !important;
+    }
+    
+    /* Ensure images appear correctly - without absolute positioning */
+    .work-massonary-grid .dsn-item-post .box-image-bg img {
+        position: relative !important;
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        display: block !important;
+    }
+    
+    /* Ensure play buttons remain visible */
+    .work-massonary-grid .dsn-item-post .play-button {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 2;
+    }
+}
+
+/* For even smaller screens */
+@media only screen and (max-width: 575px) {
+    /* Make portfolio items smaller on very small screens */
+    .work-massonary-grid .dsn-item-post {
+        margin: 15px 0 !important;
+    }
+}
+
+/* Center "Check More" button across all devices */
+.work-massonary-grid .dsn-container .dsn-btn.dsn-btn-shape {
+    margin: 30px auto !important;
+    display: table !important;
+}
+
+/* Keep all 3 portfolio cards uniform size on tablet/PC */
+@media only screen and (min-width: 768px) {
+    .work-massonary-grid .dsn-item-post .box-image-bg {
+        height: clamp(320px, 55vh, 540px) !important;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .work-massonary-grid .dsn-item-post .box-image-bg img.cover-bg-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+/* More specific targeting for the name */
+@media only screen and (max-width: 767px) {
+    #hero_title h1.ah-headline {
+        justify-content: center !important;
+        text-align: center !important;
+        width: 100% !important;
+        display: block !important;
+        margin: 0 auto !important;
+    }
+    
+    /* Target the text elements directly to ensure proper centering */
+    #hero_title h1.ah-headline span,
+    #hero_title h1.ah-headline .ah-words-wrapper,
+    #hero_title h1.title-lg {
+        text-align: center !important;
+        display: block !important;
+        width: 100% !important;
+    }
+    
+    /* Remove any fixed width or margins that might be causing alignment issues */
+    #hero_title h1.ah-headline .ah-words-wrapper {
+        margin: 0 auto !important;
+        padding: 0 !important;
+        position: relative !important;
+    }
+    
+    /* Force center alignment for the name container */
+    #dsn_header #hero_title {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+    }
+}
+
+/* === Testimonial Section Styling === */
+/* Glassmorphism effect for testimonial container across all devices */
+.testimonal-p .container .content .background-main {
+    background: rgba(255, 255, 255, 0.1) !important;
+    backdrop-filter: blur(10px) !important;
+    -webkit-backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+    border-radius: 10px !important;
+}
+
+/* === Hero Section PC / Desktop Responsive Fixes === */
+@media only screen and (min-width: 992px) {
+    #dsn_header.header-personal.h-100-v {
+        height: 100dvh;
+        min-height: 620px;
+        overflow: hidden;
+    }
+
+    #dsn_header.header-personal .dsn-hero-parallax-title > div {
+        justify-content: flex-start !important;
+    }
+
+    #dsn_header.header-personal .box-content {
+        padding-top: clamp(108px, 14.5dvh, 165px);
+    }
+
+    #dsn_header.header-personal #hero_title {
+        width: 100%;
+    }
+
+    #dsn_header.header-personal .title-lg {
+        font-size: clamp(5rem, 12.5vw, 13.5rem);
+        line-height: 1.05;
+        margin-top: clamp(10px, 2dvh, 24px);
+    }
+
+    #dsn_header.header-personal .hero-split-name {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        column-gap: clamp(160px, 16vw, 250px);
+        width: 100%;
+    }
+
+    #dsn_header.header-personal .hero-split-name .hero-name-left {
+        justify-self: end;
+        text-align: right;
+    }
+
+    #dsn_header.header-personal .hero-split-name .hero-name-right {
+        justify-self: start;
+        text-align: left;
+        transform: translateX(clamp(-22px, -1.5vw, -10px));
+    }
+
+    #dsn_header.header-personal .social-box {
+        margin-top: clamp(14px, 2.2dvh, 26px);
+        width: 100%;
+    }
+
+    #dsn_header.header-personal .social-box ul {
+        justify-content: space-between;
+        gap: clamp(20px, 3vw, 50px);
+    }
+
+    #dsn_header.header-personal .box-img {
+        position: absolute;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        width: auto;
+        max-width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        pointer-events: none;
+    }
+
+    #dsn_header.header-personal .box-img img {
+        width: auto;
+        height: clamp(440px, 80dvh, 800px);
+        max-width: min(680px, 52vw);
+        max-height: 81dvh;
+        object-fit: contain;
+        object-position: bottom center;
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    #dsn_header.header-personal.h-100-v {
+        height: 100dvh;
+        min-height: 580px;
+        max-height: 960px;
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    #dsn_header.header-personal .dsn-hero-parallax-title {
+        height: auto !important;
+        flex: 0 0 auto;
+        width: 100%;
+        z-index: 2;
+    }
+
+    #dsn_header.header-personal .dsn-hero-parallax-title > div {
+        height: auto !important;
+        justify-content: flex-start !important;
+    }
+
+    #dsn_header.header-personal .box-content {
+        padding-top: clamp(104px, 15.5dvh, 155px) !important;
+        padding-bottom: 10px;
+    }
+
+    #dsn_header.header-personal #hero_title {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center !important;
+    }
+
+    #dsn_header.header-personal #hero_title .sub-heading {
+        font-size: clamp(0.95rem, 3.8vw, 1.25rem);
+        margin-bottom: 4px;
+    }
+
+    #dsn_header.header-personal .title-lg {
+        font-size: clamp(2.85rem, 13.5vw, 5.2rem);
+        line-height: 1.04;
+        margin-top: 6px !important;
+    }
+
+    #dsn_header.header-personal .hero-split-name .hero-name-left,
+    #dsn_header.header-personal .hero-split-name .hero-name-right {
+        display: inline !important;
+        width: auto !important;
+    }
+
+    #dsn_header.header-personal .social-box {
+        margin-top: 12px !important;
+        width: 100%;
+    }
+
+    #dsn_header.header-personal .social-box ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center !important;
+        gap: 10px 20px !important;
+    }
+
+    #dsn_header.header-personal .social-box ul li,
+    #dsn_header.header-personal .social-box ul li a {
+        font-size: clamp(11px, 3vw, 13px);
+        letter-spacing: 0.08em;
+    }
+
+    #dsn_header.header-personal .box-img {
+        position: absolute !important;
+        left: 50% !important;
+        bottom: 0 !important;
+        transform: translateX(-50%) !important;
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: flex-end !important;
+        z-index: 1 !important;
+        pointer-events: none;
+    }
+
+    #dsn_header.header-personal .box-img img {
+        width: auto !important;
+        height: clamp(380px, 66dvh, 600px) !important;
+        max-width: min(94vw, 450px) !important;
+        object-fit: contain !important;
+        object-position: bottom center !important;
+        display: block !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+}
+
+/* === Preloader Mobile Fixes === */
+@media only screen and (max-width: 767px) {
+    #dsn_preloader {
+        height: 100dvh;
+    }
+
+    #dsn_preloader .logo-box {
+        max-width: calc(100vw - 32px);
+        padding-bottom: 6px;
+        text-align: center;
+    }
+
+    #dsn_preloader .logo-box .title {
+        white-space: nowrap;
+        font-size: clamp(1.45rem, 7.2vw, 2.4rem);
+        letter-spacing: clamp(1px, 0.5vw, 3px);
+        line-height: 1.2;
+        margin: 0;
+    }
+
+    #dsn_preloader .logo-box:after,
+    #dsn_preloader .logo-box:before {
+        bottom: -2px;
+    }
+}
+
+@media only screen and (max-width: 575px) {
+    #dsn_preloader .dsnload,
+    #dsn_preloader .loading-count,
+    #dsn_preloader .loading-text {
+        bottom: 30px;
+    }
+
+    #dsn_preloader .dsnload .dsnload__img img {
+        width: 64px;
+    }
+
+    #dsn_preloader .loading-count {
+        font-size: 15px;
+    }
+
+    #dsn_preloader .loading-text {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+}
