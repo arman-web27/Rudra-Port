@@ -151,14 +151,86 @@
 }
 
 /* === Testimonial Section Styling === */
+.testimonal-p,
+.testimonal-p.dsn-fade,
+.testimonal-personal {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
 /* Glassmorphism effect for testimonial container across all devices */
 .testimonal-p .container .content .background-main {
-    background: rgba(255, 255, 255, 0.1) !important;
-    backdrop-filter: blur(10px) !important;
-    -webkit-backdrop-filter: blur(10px) !important;
+    background: rgba(15, 18, 24, 0.74) !important;
+    backdrop-filter: blur(16px) !important;
+    -webkit-backdrop-filter: blur(16px) !important;
     border: 1px solid rgba(255, 255, 255, 0.18) !important;
-    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
-    border-radius: 10px !important;
+    box-shadow: 0 12px 36px 0 rgba(0, 0, 0, 0.45) !important;
+    border-radius: 12px !important;
+}
+
+.testimonal-p .container .content .background-main .testimonal-item p.title-block {
+    color: #ffffff !important;
+    line-height: 1.55;
+    font-weight: 400;
+}
+
+.testimonal-p .container .content .background-main .auther h5.sm-title-block {
+    color: #ffffff !important;
+}
+
+.testimonal-p .container .content .background-main .auther span {
+    color: rgba(255, 255, 255, 0.78) !important;
+}
+
+.testimonal-p .container .content .background-main .dsn-paginate {
+    border-top-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+.testimonal-p .container .content .background-main .dsn-paginate::after {
+    background-color: rgba(255, 255, 255, 0.18) !important;
+}
+
+.testimonal-p .container .content .background-main .dsn-paginate .dsn-icon svg path {
+    fill: #ffffff !important;
+}
+
+/* === Business Hours Direct Contact Links === */
+.contact-direct-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.contact-direct-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.contact-direct-btn:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.45);
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
+.contact-direct-btn i.fa-whatsapp {
+    color: #25d366;
+    font-size: 16px;
+}
+
+.contact-direct-btn svg.phone-icon {
+    color: var(--theme-color, #25d366);
+    flex-shrink: 0;
 }
 
 /* === Hero Section PC / Desktop Responsive Fixes === */
